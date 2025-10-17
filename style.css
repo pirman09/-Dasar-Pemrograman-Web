@@ -1,0 +1,93 @@
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  padding: 0;
+}
+
+header, nav, section, aside, article, footer {
+  padding: 20px;
+  box-sizing: border-box;
+  text-align: center;
+}
+
+header {
+  background-color: #282525;
+  color: white;
+}
+
+nav {
+  background-color: #c2dbf9;
+}
+
+nav ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+}
+
+nav ul li a {
+  text-decoration: none;
+  color: #000;
+  font-weight: bold;
+}
+
+section {
+  background-color: #fff4c2;
+  text-align: left;
+  line-height: 25px;
+}
+
+aside {
+  background-color: #c2f3f1;
+}
+
+aside img {
+  width: 300px;
+  max-width: 800px;
+  border-radius: 10px;
+  box-shadow: 0 0 10px rgba(0,0,0,0.2);
+  margin-bottom: 20px;
+  
+}
+
+article {
+  background-color: #f4d3c2;
+  text-align: left;
+  line-height: 25px;
+}
+
+footer {
+  background-color: #282525;
+  color: white;
+  line-height: normal;
+}
+
+.main-container {
+  display: grid;
+  grid-template-columns: 2fr 1fr;
+  grid-template-areas:
+    "section aside"
+    "article aside";
+  gap: 10px;
+  padding: 10px;
+}
+
+section {
+  grid-area: section;
+}
+
+aside {
+  grid-area: aside;
+}
+
+article {
+  grid-area: article;
+}
+
+.github a{
+  text-decoration: none;
+  color: purple;
+}
